@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#F7F6F2" />
+  <meta name="theme-color" content="#FFFFFF" />
   <title>BB 카페 — 연남동 로스터리 &amp; 베이커리</title>
   <meta name="description" content="연남동의 작은 로스터리 카페 BB. 직접 볶은 원두와 매일 구운 빵을 서울 마포구 동교로 123에서 만나보세요." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23143326'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' font-weight='700' fill='%23F7F6F2'%3EBB%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F3D2E'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' font-weight='700' fill='%23FFFFFF'%3EBB%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -26,7 +26,7 @@
       <a href="#about">소개</a>
       <a href="#menu">메뉴</a>
       <a href="#space">공간</a>
-      <a href="#visit">오시는 길</a>
+      <a class="nav-cta" href="#visit">오시는 길</a>
     </nav>
   </div>
 </header>
@@ -43,17 +43,26 @@
           <span class="bb" aria-hidden="true">B<span class="flip">B</span><i>.</i></span>
           <span class="side" aria-hidden="true">BEAN<br />&amp; BAKE</span>
         </h1>
-        <p>연남동에서 직접 볶은 원두와 매일 아침 구운 빵을 냅니다.</p>
+        <p class="hero-desc">연남동에서 직접 볶은 원두와 매일 아침 구운 빵을 냅니다.</p>
       </div>
     </div>
+    <a class="scroll-cue" href="#about" aria-label="아래로 스크롤">SCROLL<span aria-hidden="true"></span></a>
   </section>
+
+  <!-- 티커 -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>BEAN &amp; BAKE <em>✳</em> BB CAFE <em>✳</em> 연남동 로스터리 <em>✳</em> 평일 08:00–22:00 <em>✳</em> 주말 09:00–22:00 <em>✳</em> 서울 마포구 동교로 123 <em>✳</em>&nbsp;</span>
+      <span>BEAN &amp; BAKE <em>✳</em> BB CAFE <em>✳</em> 연남동 로스터리 <em>✳</em> 평일 08:00–22:00 <em>✳</em> 주말 09:00–22:00 <em>✳</em> 서울 마포구 동교로 123 <em>✳</em>&nbsp;</span>
+    </div>
+  </div>
 
   <!-- 소개 -->
   <section class="section intro" id="about">
     <div class="container">
       <div class="intro-grid">
         <div class="intro-head">
-          <p class="label">About BB</p>
+          <p class="label">01 — About BB</p>
           <h2>직접 볶고,<br />매일 굽습니다.</h2>
         </div>
         <div class="intro-copy">
@@ -67,8 +76,8 @@
         </div>
       </div>
 
-      <div class="intro-images">
-        <figure>
+      <div class="intro-collage">
+        <figure class="collage-a">
           <div class="frame ratio-4-3">
             <img src="assets/intro-bean.webp" width="768" height="513" alt="로스팅 기계에서 볶아지는 원두" loading="lazy" />
           </div>
@@ -77,8 +86,8 @@
             <span>매장 로스팅 · 2주 이내 원두만</span>
           </figcaption>
         </figure>
-        <figure>
-          <div class="frame ratio-4-3">
+        <figure class="collage-b">
+          <div class="frame ratio-1-1">
             <img src="assets/intro-brew.webp" width="900" height="900" alt="포터필터에서 추출되는 에스프레소" loading="lazy" />
           </div>
           <figcaption>
@@ -95,7 +104,7 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="label">Signature</p>
+          <p class="label">02 — Signature</p>
           <h2>시그니처 메뉴</h2>
         </div>
         <p class="lead">BB에서 가장 많이 찾으시는 네 가지. 나머지는 아래 전체 메뉴판에서 확인하세요.</p>
@@ -107,7 +116,7 @@
             <img src="assets/sig-latte.webp" width="1400" height="934" alt="라떼아트를 붓고 있는 바리스타" loading="lazy" />
           </div>
           <div class="card-meta">
-            <span class="no">No.01</span>
+            <span class="no">01</span>
             <h3>BB 시그니처 라떼</h3>
             <span class="price">6,500</span>
           </div>
@@ -119,7 +128,7 @@
             <img src="assets/sig-matcha.webp" width="1024" height="1024" alt="라떼아트가 그려진 제주 말차 라떼" loading="lazy" />
           </div>
           <div class="card-meta">
-            <span class="no">No.02</span>
+            <span class="no">02</span>
             <h3>제주 말차 라떼</h3>
             <span class="price">6,000</span>
           </div>
@@ -131,7 +140,7 @@
             <img src="assets/sig-cheesecake.webp" width="900" height="900" alt="바스크 치즈케이크 한 조각" loading="lazy" />
           </div>
           <div class="card-meta">
-            <span class="no">No.03</span>
+            <span class="no">03</span>
             <h3>바스크 치즈케이크</h3>
             <span class="price">6,800</span>
           </div>
@@ -143,7 +152,7 @@
             <img src="assets/sig-croissant.webp" width="1400" height="934" alt="버터 크로아상과 커피" loading="lazy" />
           </div>
           <div class="card-meta">
-            <span class="no">No.04</span>
+            <span class="no">04</span>
             <h3>버터 크로아상</h3>
             <span class="price">4,200</span>
           </div>
@@ -158,7 +167,7 @@
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="label">Menu</p>
+          <p class="label">03 — Menu</p>
           <h2>전체 메뉴</h2>
         </div>
         <p class="lead">가격은 매장 기준입니다.</p>
@@ -166,57 +175,68 @@
 
       <div class="menu-grid">
         <div class="menu-col">
-          <h3>Coffee</h3>
+          <h3><span>Coffee</span><span class="idx">01</span></h3>
           <div class="menu-item">
             <span class="name">에스프레소<span class="desc">더블 샷</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">4,000</span>
           </div>
           <div class="menu-item">
             <span class="name">아메리카노<span class="desc">핫 / 아이스 · 디카페인 변경 가능</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">4,500</span>
           </div>
           <div class="menu-item">
             <span class="name">카페라떼<span class="desc">오트밀크 변경 +500</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">5,500</span>
           </div>
           <div class="menu-item">
             <span class="name">BB 시그니처 라떼<span class="desc">비정제 설탕 시럽</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">6,500</span>
           </div>
           <div class="menu-item">
             <span class="name">바닐라빈 라떼<span class="desc">바닐라빈 시럽</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">6,000</span>
           </div>
           <div class="menu-item">
             <span class="name">오늘의 필터커피<span class="desc">그날의 싱글 오리진 원두</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">6,500</span>
           </div>
         </div>
 
         <div class="menu-col">
-          <h3>Non-coffee</h3>
+          <h3><span>Non-coffee</span><span class="idx">02</span></h3>
           <div class="menu-item">
             <span class="name">제주 말차 라떼<span class="desc">핫 / 아이스</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">6,000</span>
           </div>
           <div class="menu-item">
             <span class="name">자몽 에이드<span class="desc">생자몽</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">6,500</span>
           </div>
         </div>
 
         <div class="menu-col">
-          <h3>Bakery</h3>
+          <h3><span>Bakery</span><span class="idx">03</span></h3>
           <div class="menu-item">
             <span class="name">버터 크로아상<span class="desc">오전 8시 · 오후 2시 출고</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">4,200</span>
           </div>
           <div class="menu-item">
             <span class="name">소금빵<span class="desc">발효버터</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">3,800</span>
           </div>
           <div class="menu-item">
             <span class="name">바스크 치즈케이크<span class="desc">조각</span></span>
+            <span class="dots" aria-hidden="true"></span>
             <span class="price">6,800</span>
           </div>
         </div>
@@ -232,7 +252,7 @@
       <div class="space-media">
         <img src="assets/space.webp" width="1600" height="1067" alt="창가 좌석에 앉아 커피를 마시는 손님들" loading="lazy" />
         <div class="space-cap">
-          <p class="label">The Space</p>
+          <p class="label">04 — The Space</p>
           <h2>창가에서는 작업하고,<br />안쪽에서는 오래 머물고.</h2>
         </div>
       </div>
@@ -262,29 +282,31 @@
   <section class="section visit" id="visit">
     <div class="container">
       <div class="visit-head">
-        <p class="label">Visit</p>
+        <p class="label">05 — Visit</p>
         <h2>연남동에서 만나요.</h2>
       </div>
 
-      <div class="vrow">
-        <span class="k">Address</span>
-        <span class="v">서울 마포구 동교로 123, 1층
-          <small>홍대입구역 3번 출구에서 연트럴파크를 따라 도보 7분 · 연남동 골목 안쪽, 갈색 간판이 보이면 다 오신 겁니다.</small></span>
-        <span></span>
-      </div>
+      <div class="visit-card">
+        <div class="vrow">
+          <span class="k">Address</span>
+          <span class="v">서울 마포구 동교로 123, 1층
+            <small>홍대입구역 3번 출구에서 연트럴파크를 따라 도보 7분 · 연남동 골목 안쪽, 갈색 간판이 보이면 다 오신 겁니다.</small></span>
+          <span></span>
+        </div>
 
-      <div class="vrow">
-        <span class="k">Hours</span>
-        <span class="v">평일 08:00–22:00 · 주말 09:00–22:00
-          <small>라스트 오더 21:30 · 연중무휴</small></span>
-        <span class="open-status" id="openStatus" role="status"><span class="dot" aria-hidden="true"></span><span id="openText">영업 시간 확인 중</span></span>
-      </div>
+        <div class="vrow">
+          <span class="k">Hours</span>
+          <span class="v">평일 08:00–22:00 · 주말 09:00–22:00
+            <small>라스트 오더 21:30 · 연중무휴</small></span>
+          <span class="open-status" id="openStatus" role="status"><span class="dot" aria-hidden="true"></span><span id="openText">영업 시간 확인 중</span></span>
+        </div>
 
-      <div class="vrow">
-        <span class="k">Contact</span>
-        <span class="v"><a href="mailto:hello@bbcafe.kr">hello@bbcafe.kr</a>
-          <small>단체 주문, 케이크 예약, 원두 구매 문의를 받습니다. 음료와 빵 모두 포장 가능합니다.</small></span>
-        <span></span>
+        <div class="vrow">
+          <span class="k">Contact</span>
+          <span class="v"><a href="mailto:hello@bbcafe.kr">hello@bbcafe.kr</a>
+            <small>단체 주문, 케이크 예약, 원두 구매 문의를 받습니다. 음료와 빵 모두 포장 가능합니다.</small></span>
+          <span></span>
+        </div>
       </div>
     </div>
   </section>
@@ -293,12 +315,16 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="footer-brand">
-      <span class="footer-mark" aria-hidden="true">B<span class="flip">B</span><i>.</i></span>
-      <p class="footer-line"><b>BB CAFE</b> · 서울 마포구 동교로 123, 1층 · <a href="mailto:hello@bbcafe.kr">hello@bbcafe.kr</a></p>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-mark" aria-hidden="true">B<span class="flip">B</span><i>.</i></span>
+        <p class="footer-line"><b>BB CAFE</b> · 서울 마포구 동교로 123, 1층 · <a href="mailto:hello@bbcafe.kr">hello@bbcafe.kr</a></p>
+      </div>
+      <a class="footer-top-link" href="#top">BACK TO TOP ↑</a>
     </div>
     <p class="footer-note">© 2026 BB 카페 · 실제로 없는 가상의 카페를 가정한 예시 사이트입니다.</p>
   </div>
+  <div class="footer-giant" aria-hidden="true">B<span class="flip">B</span><i>.</i></div>
 </footer>
 
 <script>
