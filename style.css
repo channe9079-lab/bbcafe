@@ -86,12 +86,49 @@ h1, h2, h3, p, figure, ul {
   gap: 24px;
 }
 
+/* ---------- BB mark (restored mirrored-B logo) ---------- */
+
+.logo-mark,
+.hero-logo .bb,
+.footer-mark {
+  font-family: "Anton", "Pretendard Variable", Pretendard, sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+.flip {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+.logo-mark i,
+.hero-logo .bb i,
+.footer-mark i {
+  font-style: normal;
+  color: inherit;
+}
+
 .logo {
-  font-size: 18px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 9px;
   color: var(--green);
   white-space: nowrap;
+  line-height: 1;
+}
+
+.logo-mark {
+  font-size: 25px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+
+.logo-word {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
   line-height: 1;
 }
 
@@ -221,12 +258,32 @@ h2 {
   margin-bottom: 12px;
 }
 
-.hero h1 {
-  font-size: clamp(36px, 4.4vw, 56px);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
+.hero-logo {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(12px, 1.6vw, 22px);
+  margin: 0;
   color: #FFFFFF;
+  line-height: 0.82;
+}
+
+.hero-logo .bb {
+  font-size: clamp(60px, 7.6vw, 108px);
+  line-height: 0.82;
+  letter-spacing: 0.01em;
+  color: #FFFFFF;
+}
+
+.hero-logo .side {
+  padding-bottom: clamp(6px, 0.9vw, 12px);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: clamp(14px, 1.5vw, 21px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .hero-content p:last-child {
@@ -638,6 +695,20 @@ h2 {
   gap: 8px;
 }
 
+.footer-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.footer-mark {
+  flex: none;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--on-dark);
+}
+
 .footer-line {
   font-size: 14.5px;
   line-height: 1.65;
@@ -698,7 +769,16 @@ h2 {
   }
 
   .logo {
-    font-size: 16px;
+    gap: 8px;
+  }
+
+  .logo-mark {
+    font-size: 22px;
+  }
+
+  .logo-word {
+    font-size: 12px;
+    letter-spacing: 0.12em;
   }
 
   .site-nav {
@@ -816,8 +896,20 @@ h2 {
 
 @media (max-width: 420px) {
   .logo {
-    font-size: 15px;
-    letter-spacing: 0.04em;
+    gap: 7px;
+  }
+
+  .logo-mark {
+    font-size: 20px;
+  }
+
+  .logo-word {
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+  }
+
+  .footer-mark {
+    font-size: 21px;
   }
 
   .site-nav {
